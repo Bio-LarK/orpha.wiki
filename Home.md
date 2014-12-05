@@ -1,1 +1,1 @@
-Welcome to the Orphanet Wiki
+Welcome to the Orpha Wiki
