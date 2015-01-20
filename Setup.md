@@ -14,12 +14,18 @@
 ### Enable Clean URLS
 * Configuration > Clean Urls > Run the clean URL test 
 * If test succeeds move on to next section, otherwise
-* FIXME: put sbin in PATH
-* ```/usr/sbin/a2enmod rewrite``` = "Module rewrite already enabled"
-* ```nano /etc/apache2/apache2.conf```
-* Find ```AccessFileName .htaccess``` and add 
-```
-AllowOverride All
-AccessFileName .htaccess
-```
-* I give up. Not working.
+* ```sudo 2enmod rewrite``` = "Module rewrite already enabled"
+* Check URL works: ```http://130.56.248.140/new_orpha/api/``` = "Services Endpoint "api" has been setup successfully."
+
+### Setup API Options
+* Structure > Services > api "Edit Resources"
+* Server Tab >
+* Response formatters "json" only
+* Request parsing " application/json"
+* Save
+
+### Resources
+* Structure > Services > api "Edit Resources"
+* Resources Tab >
+* Enable "entity_node"
+
