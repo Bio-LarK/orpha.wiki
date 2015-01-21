@@ -24,6 +24,11 @@
 * Request parsing " application/json"
 * Save
 
+### Entity Processing
+* Modules > Services Entity > Configure
+* Enable "Clean Entity Processor"
+* Save configuration 
+
 ### Resources
 * Structure > Services > api "Edit Resources"
 * Resources Tab >
