@@ -1,4 +1,4 @@
-<!--
+
                     // two tasks
                     // read text
                     // inspect phenotypes
@@ -24,4 +24,4 @@
 
                     // people will want to edit sections
                     
-                    -->
+                    
