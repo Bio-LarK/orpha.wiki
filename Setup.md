@@ -1,3 +1,6 @@
+### DB Setup
+* Make sure field_disorder_class_target_id in field_data_field_disorder_class and field_revision_field_disorder_class is NOT UNSIGNED INT
+
 ### Log In
 * Username and password (TODO: work out where these should be stored)
 
